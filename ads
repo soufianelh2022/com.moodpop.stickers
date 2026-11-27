@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "adsEnabled": true,
+  "adsEnabled": false,
   "placements": {
     "banner": { "enabled": true, "adUnitId": "" },
     "native": { "enabled": true, "adUnitId": "" },
